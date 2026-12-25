@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="חמישיות">
+  <rect width="512" height="512" fill="#0f172a" />
+  <circle cx="256" cy="256" r="168" fill="#c2410c" />
+  <g fill="none" stroke="#fff7ed" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="256" cy="256" r="168" />
+    <line x1="88" y1="256" x2="424" y2="256" />
+    <line x1="256" y1="88" x2="256" y2="424" />
+    <path d="M 136 138 Q 214 256 136 374" />
+    <path d="M 376 138 Q 298 256 376 374" />
+  </g>
+</svg>

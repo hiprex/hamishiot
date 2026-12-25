@@ -1,0 +1,8 @@
+{
+  "name": "Remix  V1.0 חמישיות — סגל חמישיות סטטיסטיקה",
+  "description": "מערכת לניהול סגל כדורסל, נוכחות, הנחות ניקוד, ומחולל חמישיות חוקיות למאמנים על הקווים.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

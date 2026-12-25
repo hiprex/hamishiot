@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Heebo", system-ui, -apple-system, sans-serif;
+  --font-sans: "Assistant", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-court-bg: #F6F5F2;
+  --color-court-surface: #FFFFFF;
+  --color-court-border: #E4E1DA;
+  --color-court-divider: #ECEAE4;
+  --color-court-zebra: #FAF9F7;
+  --color-court-colhead: #ECEAE4;
+  --color-court-badge: #F0EEE9;
+  --color-court-slate: #14181F;
+  --color-court-header: #232933;
+  --color-court-muted: #5B6472;
+  --color-court-accent: #D94E1F;
+  --color-court-accent-soft: #FDF2EE;
+  --color-court-danger: #B91C1C;
+
+  --shadow-court: 0 1px 2px rgba(20, 24, 31, 0.04);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #14181F;
+    color: var(--color-court-slate);
+  }
+
+  body {
+    background-color: #14181F;
+    color: var(--color-court-slate);
+    -webkit-overflow-scrolling: touch;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+
+/* Crisp custom scrollbars for horizontal scrollers and desktop tables */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
